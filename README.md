@@ -12,7 +12,7 @@ npx skills add mateusdcc/prooflab-book-authoring \
   --agent codex --agent antigravity --agent claude-code
 ```
 
-Keep the agent flags for the apps you use. This repository is private, so authenticate GitHub access first. The CLI uses the configured repository credentials and can install from a local checkout too. See the [skills CLI installation and authentication reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+Keep the agent flags for the apps you use. The public repository can be installed directly. The CLI also supports installing from a local checkout. See the [skills CLI installation and authentication reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
 
 Ask your agent to “Use the ProofLab Book Author skill to draft and validate a book on metric spaces.” In Codex, the explicit skill name is `$prooflab-book-author`. In Antigravity and Claude Code, use `/prooflab-book-author` after skill installation.
 
