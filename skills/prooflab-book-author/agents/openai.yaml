@@ -1,0 +1,4 @@
+interface:
+  display_name: "ProofLab Book Author"
+  short_description: "Author and verify ProofLab books"
+  default_prompt: "Use $prooflab-book-author to design and validate a ProofLab book."

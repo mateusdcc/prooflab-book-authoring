@@ -1,0 +1,12 @@
+{
+  "name": "prooflab-authoring",
+  "interface": { "displayName": "ProofLab Authoring" },
+  "plugins": [
+    {
+      "name": "prooflab-book-authoring",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

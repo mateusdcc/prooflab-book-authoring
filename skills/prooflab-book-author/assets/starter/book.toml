@@ -1,0 +1,60 @@
+title = "Logic Starter"
+
+[[entries]]
+id = "logic_starter_identity"
+section = "Implication"
+kind = "theorem"
+title = "An assumption proves itself"
+statement = "For any proposition P, P implies P."
+latex = "P \\to P"
+variables = [{ id = "P", type = "Prop" }]
+goal = "P → P"
+worked = true
+guidance = '''
+Introduce names the assumed proposition. The goal becomes P and the context now contains hP : P, so Use can close it.
+'''
+proof = '''
+Introduce hP.
+Use [hP].
+'''
+
+[[entries]]
+id = "logic_starter_pair"
+section = "Conjunction"
+kind = "theorem"
+title = "Keep both assumptions"
+statement = "If P and Q are given, prove P ∧ Q."
+latex = "P \\to Q \\to (P \\land Q)"
+variables = [{ id = "P", type = "Prop" }, { id = "Q", type = "Prop" }]
+goal = "P → Q → P ∧ Q"
+guidance = '''
+Treat the arrows as assumptions you can name. After that, ask how to turn a conjunction into two tasks.
+'''
+
+[[entries]]
+id = "logic_starter_entails"
+section = "Reusable rules"
+kind = "definition"
+title = "Entailment"
+statement = "P entails Q when P implies Q."
+signature = "(P Q : Prop) : Prop"
+value = "P → Q"
+notation = '$1 \Rightarrow $2'
+description = "Apply a proof of this implication to a proof of P to obtain Q."
+
+[[entries]]
+id = "logic_starter_entails_apply"
+section = "Reusable rules"
+kind = "theorem"
+title = "Use entailment"
+statement = "When P entails Q and P holds, Q holds."
+variables = [{ id = "P", type = "Prop" }, { id = "Q", type = "Prop" }]
+hypotheses = [{ id = "rule", type = "prooflab_logic_starter_entails P Q" }, { id = "premise", type = "P" }]
+goal = "Q"
+library = true
+parameter_docs = { P = "The assumed proposition.", Q = "The conclusion.", rule = "A proof that P entails Q.", premise = "A proof of P." }
+description = "Apply the entailment rule to an established premise."
+proof = '''
+Apply [rule].
+Use [premise].
+'''

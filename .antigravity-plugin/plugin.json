@@ -1,0 +1,6 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "prooflab-book-authoring",
+  "version": "0.1.0",
+  "description": "Author and verify mathematical proposition books for ProofLab."
+}

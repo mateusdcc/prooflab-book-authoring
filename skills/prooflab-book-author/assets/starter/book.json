@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "logic-starter",
+  "title": "Logic Starter",
+  "description": "An example ProofLab book on implications and conjunctions.",
+  "deck": "book.toml",
+  "requires": []
+}

@@ -1,0 +1,9 @@
+# Training fixture for the authoring skill. Keep real book solutions private.
+[solutions]
+logic_starter_pair = '''
+Introduce hP.
+Introduce hQ.
+Split.
+Use [hP].
+Use [hQ].
+'''
